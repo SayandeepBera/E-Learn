@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>E-learning Platform</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">E-Learn</div>
+            <nav class="nav" id="nav-menu">
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#featured" class="nav-link">Trending</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Discover, Learn, and Grow</h1>
+            <p>Access the best courses anytime, anywhere.</p>
+            <a href="#courses" class="btn-primary">Browse Courses</a>
+        </div>
+    </section>
+
+    <section id="courses" class="courses container">
+        <h2>Our Popular Courses</h2>
+        <div class="course-list">
+            <div class="course-card" data-course="1">
+                <img src="./images/img1.jpg" alt="Web Development" />
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS, JavaScript and build modern websites.</p>
+                <button class="btn-detail">View Details</button>
+            </div>
+            <div class="course-card" data-course="2">
+                <img src="./images/img2.webp" alt="Data Science" />
+                <h3>Data Science</h3>
+                <p>Master data analysis, machine learning and visualization.</p>
+                <button class="btn-detail">View Details</button>
+            </div>
+            <div class="course-card" data-course="3">
+                <img src="./images/img3.jpg" alt="Digital Marketing" />
+                <h3>Digital Marketing</h3>
+                <p>Understand marketing strategies for the digital world.</p>
+                <button class="btn-detail">View Details</button>
+            </div>
+            <div class="course-card" data-course="4">
+                <img src="./images/img4.jpg" alt="UI/UX Design" />
+                <h3>UI/UX Design</h3>
+                <p>Learn how to design user-friendly interfaces and experiences.</p>
+                <button class="btn-detail">View Details</button>
+            </div>
+            <div class="course-card" data-course="5">
+                <img src="./images/img5.webp" alt="Python Programming" />
+                <h3>Python Programming</h3>
+                <p>Get proficient in Python for programming and automation.</p>
+                <button class="btn-detail">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured" class="featured container">
+        <h2>Trending Course</h2>
+        <div class="featured-course">
+            <img src="./images/./img6.png" alt="Full Stack Development" />
+            <div class="featured-content">
+                <h3>Full Stack Development</h3>
+                <p>Comprehensive course covering frontend and backend development with hands-on projects. Learn key technologies like HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB. Build real-world applications, RESTful APIs, and deploy projects using best practices. Gain practical skills in debugging, version control, and responsive design for industry readiness.</p>
+                <a href="#courses" class="btn-primary">Enroll Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about container">
+        <h2>About Us</h2>
+        <p>Our mission at E-Learn is to make quality education accessible to everyone, everywhere. We believe in empowering learners through technology and providing engaging and practical courses that cater to diverse learning needs.</p>
+        <p>With expert instructors, interactive content, and a supportive community, we continuously strive to improve learning experiences for students around the world.</p>
+    </section>
+
+    <section id="contact" class="contact container">
+        <h2>Contact Us</h2>
+        <p>If you have any questions, feedback, or need support, please reach out to us!</p>
+        <ul>
+            <li>Email: <a href="sayandeepberag29fsd@gmail.com">sayandeepberag29fsd@gmail.com</a></li>
+            <li>Phone: (+91) 8348034909</li>
+            <li>Address: Dum Dum, North 24 Parganas, West Bengal</li>
+        </ul>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 E-Learn. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="course-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+        <div class="modal-content">
+            <button class="close-btn" id="close-modal" aria-label="Close modal">&times;</button>
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+            <a href="#courses" class="btn-primary modal-enroll-btn">Enroll Now</a>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
